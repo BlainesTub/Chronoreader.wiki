@@ -1,0 +1,3 @@
+Colour Palate!
+What colours are associated with reading!
+What should the logo look like...
